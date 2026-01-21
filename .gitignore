@@ -1,0 +1,2 @@
+/node_modules hum kabhi bhi github pe node_modules upload nahi karte hain kyunki ye bahut bada folder hota hai aur isme humare project ke dependencies hote hain jo hum easily npm install karke la sakte hain.
+/.env security reasons
